@@ -9,4 +9,8 @@ class params:
         self.n_epochs = 600
         self.eval_epoch = 1
         self.resume = False
-        self.ckpt = "./ckpt/nyucadpc.pt"
+        # Resuming training requires a full checkpoint.
+        self.ckpt = {
+            'SSC-PC': './ckpt/sscpc.pt',
+            'NYUCAD-PC': './ckpt/nyucadpc.pt',
+        }[self.dataset]
