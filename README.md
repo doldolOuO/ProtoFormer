@@ -67,9 +67,9 @@ CUDA_VISIBLE_DEVICES=0 python train.py
 CUDA_VISIBLE_DEVICES=0 python test.py
 ```
 ### Pre-trained weights
-- [SSC-PC](https://drive.google.com/file/d/1StgClDcE9VaymA9B6zkdNabtHj_NDzQu/view?usp=drive_link)
+- [SSC-PC](https://drive.google.com/)
 
-- [NYUCAD-PC](https://drive.google.com/file/d/1wJuXDbD81THfG2Cig9Ljd16SS_HXqlb8/view?usp=drive_link)
+- [NYUCAD-PC](https://drive.google.com/)
 
 ## ❤️ Acknowledgements
 Some of the code of this repo is borrowed from:
